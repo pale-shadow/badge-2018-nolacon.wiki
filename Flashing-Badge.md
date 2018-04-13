@@ -1,7 +1,11 @@
 # Arduino IDE Setup
 
-* Boards
-* Libraries
+[Download the Arduino IDE](https://www.arduino.cc/en/Main/Software)
+
+## Add ESP8266 12E Boards
+
+
+## Add Libraries
 
 # Make Changes
 
