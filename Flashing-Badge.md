@@ -5,6 +5,8 @@
 
 ## Add ESP8266 12E Boards
 
+Add support for our microprocessor to the Arduino IDE:
+
 * Open the preferences window from the Arduino IDE. Go to File > Preferences
 * Enter http://arduino.esp8266.com/stable/package_esp8266com_index.json into the “Additional Board Manager URLs” field.
 * Open boards manager. Go to Tools > Board > Boards Manager
