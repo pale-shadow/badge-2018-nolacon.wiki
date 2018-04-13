@@ -14,6 +14,11 @@
  
 ## Add Libraries
 
+* Adafruit_GFX
+* Adafruit_SSD1306
+* APA102
+
+
 # Make Changes
 
 ## Change Wireless Settings
