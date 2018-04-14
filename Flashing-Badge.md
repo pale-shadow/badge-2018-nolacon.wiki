@@ -16,11 +16,16 @@ Add support for our microprocessor to the Arduino IDE:
  
 ## Add Libraries
 
-* Adafruit_GFX
-* Adafruit_SSD1306
-* APA102
+Run these commands in Linux to install supporting libraries. 
+Note that a restart of Arduino IDE may be required. 
 
-
+```
+cd ~/Arduino
+git clone git@github.com:adafruit/Adafruit-GFX-Library.git
+git clone git@github.com:adafruit/Adafruit_SSD1306.git
+git clone git@github.com:pololu/apa102-arduino.git
+git clone git@github.com:brunialti/MENWIZ.git
+```
 # Make Changes
 
 ## Change Wireless Settings
