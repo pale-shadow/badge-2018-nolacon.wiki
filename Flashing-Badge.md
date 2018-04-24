@@ -18,6 +18,12 @@ Add support for our microprocessor to the Arduino IDE:
  
 ## Add Libraries
 
+### Windows Setup
+
+
+
+### Linux Setup
+
 Run these commands in Linux to install supporting libraries. 
 Note that a restart of Arduino IDE may be required. 
 
