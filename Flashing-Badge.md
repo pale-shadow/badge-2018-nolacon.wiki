@@ -7,7 +7,9 @@
 
 Add support for our microprocessor to the Arduino IDE:
 
-* Open the preferences window from the Arduino IDE. Go to File > Preferences
+* Open the preferences window from the Arduino IDE. 
+    * For Windows, Go to File > Preferences
+    * For Mac, Go to Arduino > Preferences
 * Enter http://arduino.esp8266.com/stable/package_esp8266com_index.json into the “Additional Board Manager URLs” field.
 * Go to Tools > Board > Boards Manager and open the "Board Manager" window.
 * Scroll down, select the ESP8266 board menu and install “esp8266”
