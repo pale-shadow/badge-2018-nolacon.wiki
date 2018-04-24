@@ -30,6 +30,7 @@ cd ~/Arduino
 git clone git@github.com:adafruit/Adafruit-GFX-Library.git
 git clone git@github.com:adafruit/Adafruit_SSD1306.git
 git clone git@github.com:pololu/apa102-arduino.git
+git clone git@github.com:ivanseidel/ArduinoThread.git
 ```
 
 ### Add Libraries on Windows
