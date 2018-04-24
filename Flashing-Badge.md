@@ -12,7 +12,7 @@ Add support for our microprocessor to the Arduino IDE:
     * For Mac, Go to Arduino > Preferences
 * Enter http://arduino.esp8266.com/stable/package_esp8266com_index.json into the “Additional Board Manager URLs” field.
 * Go to Tools > Board > Boards Manager and open the "Board Manager" window.
-* Scroll down, select the ESP8266 board menu and install “esp8266”
+* Scroll down, select the "esp8266 by ESP8266 Community" option and click install
 * Choose the "NodeMCU 1.0 (ESP8266-12E Module)" board from Tools > Board > Generic ESP8266 Module
 
  
