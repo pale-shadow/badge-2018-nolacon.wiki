@@ -47,7 +47,7 @@ Now Open the "nola_con.ino" file in the Arduino IDE.
 
 ## Update Your Handle
 
-On line 40 in the file "MyMenu.h", update your handle:
+On line 40 in the file "MyMenu.h", replace "@nola_con" with your handle:
 
 ```
 const String myHandle = "@nola_con";
