@@ -56,4 +56,4 @@ const String myHandle = "@nola_con";
 
 ## Change Wireless Settings
 
-# Download the Code
+# Flash the Board
