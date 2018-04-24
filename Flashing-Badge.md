@@ -43,6 +43,17 @@ git clone git@github.com:ivanseidel/ArduinoThread.git
 
 # Make Changes
 
+Now Open the "nola_con.ino" file in the Arduino IDE. 
+
+## Update Your Handle
+
+On line 40 in the file "MyMenu.h", update your handle:
+
+```
+const String myHandle = "@nola_con";
+```
+
+
 ## Change Wireless Settings
 
 # Download the Code
