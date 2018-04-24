@@ -18,9 +18,7 @@ Add support for our microprocessor to the Arduino IDE:
  
 ## Add Libraries
 
-### Add Libraries on Windows
-
-
+### Add Libraries on Mac 
 
 ### Add Libraries on Linux
 
@@ -32,8 +30,10 @@ cd ~/Arduino
 git clone git@github.com:adafruit/Adafruit-GFX-Library.git
 git clone git@github.com:adafruit/Adafruit_SSD1306.git
 git clone git@github.com:pololu/apa102-arduino.git
-git clone git@github.com:brunialti/MENWIZ.git
 ```
+
+### Add Libraries on Windows
+
 # Make Changes
 
 ## Change Wireless Settings
