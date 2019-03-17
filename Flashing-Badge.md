@@ -53,7 +53,6 @@ On line 40 in the file "MyMenu.h", replace "@nola_con" with your handle:
 const String myHandle = "@nola_con";
 ```
 
-
 ## Change Wireless Settings
 
 ## Flash the Board
@@ -61,4 +60,9 @@ const String myHandle = "@nola_con";
 ## Fix Display Settings
 
 If you get error of "Height incorrect, please fix Adafruit_SSD1306.h!":
-Open Adafruit_SSD1306.h file, in the path like "C:\Users\user\Documents\Arduino\libraries\Adafruit_SSD1306\Adafruit_SSD1306.h". Un-comment "#define SSD1306_128_64", and comment "#define SSD1306_128_32".
+Open Adafruit_SSD1306.h file, in the path like 
+```
+"C:\Users\user\Documents\Arduino\libraries\Adafruit_SSD1306\Adafruit_SSD1306.h"
+/home/thedevilsvoice/Arduino/libraries/Adafruit_SSD1306/Adafruit_SSD1306.h
+```
+Un-comment "#define SSD1306_128_64", and comment "#define SSD1306_128_32".
